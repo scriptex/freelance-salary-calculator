@@ -89,7 +89,7 @@ export default function Home() {
 	const [currency, setCurrency] = useState<Currency>(BASE_CURRENCY);
 	const [hourRate, setHourRate] = useState<number | undefined>();
 	const [yearRate, setYearRate] = useState<number | undefined>();
-	const [insurance, setInsurance] = useState<number | undefined>(2300);
+	const [insurance, setInsurance] = useState<number | undefined>(2400);
 	const [monthlyRate, setMonthlyRate] = useState<number | undefined>();
 	const [currencyData, setCurrencyData] = useState<CurrencyAPIData>({});
 	const [hoursInMonth, setHoursInMonth] = useState(((365 - 52 * 2 - 20 - 12) / 12) * 8);
